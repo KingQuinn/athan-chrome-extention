@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            width: 300px;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        h2 {
+            margin: 0 0 15px 0;
+            text-align: center;
+        }
+
+        .prayer-time {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .next {
+            background: rgba(255, 255, 255, 0.4);
+            font-weight: bold;
+        }
+
+        #location {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 12px;
+            opacity: 0.9;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>🕌 Prayer Times</h2>
+    <div id="content">
+        <div class="loading">Loading prayer times...</div>
+    </div>
+    <div id="location"></div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
